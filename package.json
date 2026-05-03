@@ -1,0 +1,21 @@
+{
+  "name": "scraper",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "scrape": "node scraper.js",
+    "start": "node coordinator.js",
+    "dashboard": "node dashboard.js",
+    "add-session": "node add-session.js",
+    "backfill": "node backfill-leads.js",
+    "test": "node --test test/shared-state.test.js test/stress.test.js test/worker-integration.test.js test/website-extraction.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "playwright": "^1.59.1",
+    "proper-lockfile": "^4.1.2"
+  }
+}

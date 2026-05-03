@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Sensitive / environment data — NEVER commit these
+sessions.json
+cookies.json
+cookies_batch.json
+cookies_batch.backup.json
+
+# Generated data — local to each machine
+shared/
+logs/
+browser-profiles/
+progress.json
+leads.json
+leads.csv
+leads_clean.json
+leads_clean.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
+*.log
+
+# Misc output
+results.json
+
+# Playwright
+test-results/
+playwright-report/

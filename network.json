@@ -1,0 +1,4 @@
+{
+  "networks": ["Harlekin", "Nokia X10"],
+  "switchIntervalMinutes": 40
+}
